@@ -1,12 +1,13 @@
 import React from "react";
-import RegistrationForm from "./Components/Registeration";
-import RegistrationReact from "./Components/RegistrationReact";
+import ContactForm from "./Components/ContactFrom";
 
 const App = () => {
   return (
     <>
       {/* <RegistrationForm /> */}
-      <RegistrationReact />
+      {/* <RegistrationReact /> */}
+      {/* <LoginForm /> */}
+      <ContactForm />
     </>
   );
 };
